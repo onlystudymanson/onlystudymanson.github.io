@@ -10,7 +10,7 @@ sections:
         - text: View Publications
           url: '#publications'
         - text: Download CV
-          url: /files/Seung_Jae_Son_CV.pdf
+          url: /files/Seung_Jae_Son_CV.pdf?v=acd8a41034fc
           download: true
     design:
       css_style: 'padding-top: 0; padding-bottom: 0;'
