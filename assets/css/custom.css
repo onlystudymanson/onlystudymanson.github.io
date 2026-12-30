@@ -25,6 +25,10 @@ main:has(figure.plastic-slit-demo) > h1 + div {
   margin-top: 0.5rem;
 }
 
+.prose .plastic-slit-demo figcaption > p {
+  margin: 0;
+}
+
 .prose .plastic-slit-demo + p {
   margin-top: 1rem;
 }
