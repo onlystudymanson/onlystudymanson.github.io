@@ -7,10 +7,6 @@ image:
   preview_only: true
 ---
 
-This project explores the use of plastic slits in fringe projection profilometry for 3D measurement.
-
-## Pattern generation
-
 {{< figure
   src="plastic-slit-pattern-sequence.gif"
   alt="Animation of the plastic slit assembly cycling through patterns for LED fringe projection."
@@ -19,3 +15,5 @@ This project explores the use of plastic slits in fringe projection profilometry
   height="1080"
   loading="lazy"
 >}}
+
+This project explores the use of plastic slits in fringe projection profilometry for 3D measurement.
