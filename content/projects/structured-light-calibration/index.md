@@ -18,3 +18,9 @@ image:
 >}}
 
 This project explores the use of plastic slits in fringe projection profilometry for 3D measurement.
+
+## Related paper
+
+{{< related-publication "/publications/model-free-distorted-patterns/" >}}
+
+This paper demonstrates 3D reconstruction using distorted circular and hyperbolic fringe patterns without requiring an explicit mathematical model of the projected patterns. By relaxing requirements on projector optics, this approach is relevant to developing simple, low-cost systems such as the plastic-slit projector explored in this project.

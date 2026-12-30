@@ -1,0 +1,9 @@
+{{ $page := .Page }}
+{{ $path := .Get 0 }}
+{{ with site.GetPage $path }}
+  <div class="not-prose">
+    {{ partial "views/publication-card.html" (dict "item" . "page" $page) }}
+  </div>
+{{ else }}
+  {{ errorf "Related publication not found: %s" $path }}
+{{ end }}
