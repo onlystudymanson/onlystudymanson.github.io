@@ -8,6 +8,7 @@ image:
 ---
 
 {{< figure
+  class="plastic-slit-demo"
   src="plastic-slit-pattern-sequence.gif"
   alt="Animation of the plastic slit assembly cycling through patterns for LED fringe projection."
   caption="Plastic slit masks shape LED illumination into fringe patterns for 3D measurement. This animation illustrates the slit arrangement and pattern sequence used in the system."

@@ -4,3 +4,27 @@
   overflow: visible;
   -webkit-line-clamp: unset;
 }
+
+/* Keep the first project's title, animation, and explanation together. */
+main:has(figure.plastic-slit-demo) > h1 + div {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+.prose figure.plastic-slit-demo {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.plastic-slit-demo img {
+  display: block;
+  margin: 0;
+}
+
+.prose .plastic-slit-demo figcaption {
+  margin-top: 0.5rem;
+}
+
+.prose .plastic-slit-demo + p {
+  margin-top: 1rem;
+}
