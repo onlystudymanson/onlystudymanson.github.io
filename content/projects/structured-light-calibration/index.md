@@ -21,6 +21,6 @@ This project explores the use of plastic slits in fringe projection profilometry
 
 ## Related paper
 
-{{< related-publication "/publications/model-free-distorted-patterns/" >}}
+{{< related-publication "/publications/auxiliary-camera-quasi-calibration/" >}}
 
-This paper demonstrates 3D reconstruction using distorted circular and hyperbolic fringe patterns without requiring an explicit mathematical model of the projected patterns. By relaxing requirements on projector optics, this approach is relevant to developing simple, low-cost systems such as the plastic-slit projector explored in this project.
+This paper uses a temporary auxiliary camera to establish a mapping from absolute fringe phase to 3D coordinates, avoiding explicit projector calibration. The auxiliary camera is then removed, leaving a compact single-camera, single-projector system. This flexibility makes the approach suitable for nonstandard projectors such as the plastic-slit system shown above.
